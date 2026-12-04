@@ -15,11 +15,11 @@ pull requests manually. For the rules and conventions, see [`../AGENTS.md`](../A
 
 ```bash
 # Full history (large):
-git clone https://github.com/malik05051/linux.git
+git clone https://github.com/malik05051/linux-without-pid1-signalunkillable.git
 cd linux
 
 # Faster, if you only need the tip:
-git clone --depth 1 https://github.com/malik05051/linux.git
+git clone --depth 1 https://github.com/malik05051/linux-without-pid1-signalunkillable.git
 ```
 
 The default branch is **`master`**. Never commit to it directly. Start every change on a
@@ -80,7 +80,7 @@ This environment exposes GitHub through **`gh api` (REST) only** — no `gh pr`/
 porcelain, no GraphQL. Set the repo once:
 
 ```bash
-OWNER=malik05051 REPO=linux
+OWNER=malik05051 REPO=linux-without-pid1-signalunkillable
 ```
 
 ### Open a pull request

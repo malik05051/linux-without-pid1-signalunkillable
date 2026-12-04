@@ -108,6 +108,7 @@ Because this kernel can panic on `kill -9 1`, validate in a throwaway guest:
 
 ## Scope boundaries
 
-- This repo is **only** `malik05051/linux`. Don't reach into or assume other repos.
+- This repo is **only** `malik05051/linux-without-pid1-signalunkillable`. Don't reach
+  into or assume other repos.
 - Prefer the smallest change that satisfies the task. If something looks worth fixing
   but is out of scope, note it rather than bundling it in.
